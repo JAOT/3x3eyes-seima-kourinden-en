@@ -19,6 +19,8 @@ the ROM analysis, tools and translation were done with the help of Claude (Anthr
 
 ## Status
 
+Game was finished fully. Not big errors were found. 
+
 Work in progress, but playable from start to end in English:
 
 - Full script translated (826 messages), plus menus, battle text, item, spell, enemy and location names.
